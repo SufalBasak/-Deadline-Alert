@@ -1,0 +1,6 @@
+{
+  "name": "The Last-Minute Life Saver",
+  "description": "An AI-powered productivity companion that helps you manage deadlines, prioritize tasks, break tasks into actionable steps, and stay on top of your daily schedule with smart reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
